@@ -1,13 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:quizzada/app.dart';
 
-void main() {
-  runApp(
-    const MaterialApp(
-      home: Scaffold(
-        body: Center(
-          child: Text('Quizzada'),
-        ),
-      ),
-    ),
-  );
+void main(){
+  runApp(const ProviderScope(child: App()));
 }
