@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:quizzada/ui/auth/screens/splash_screen.dart';
+import 'package:quizzada/ui/gallery/gallery_screen.dart';
 import 'package:quizzada/ui/core/themes/app_theme.dart';
 
 class App extends StatelessWidget {
@@ -11,7 +11,7 @@ class App extends StatelessWidget {
       title: 'Quizzada',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.dark,
-      home: const SplashScreen(),
+      home: const GalleryScreen(),
     );
   }
 }
