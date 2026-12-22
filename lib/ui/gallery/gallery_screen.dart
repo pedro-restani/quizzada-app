@@ -25,6 +25,36 @@ class GalleryScreen extends StatelessWidget {
                   label: 'Entrar',
                   onPressed: () {},
                 ),
+                QzButton(
+                  label: 'Secundário',
+                  type: QzButtonType.secondary,
+                  onPressed: () {},
+                ),
+                QzButton(
+                  label: 'Fantasma',
+                  type: QzButtonType.ghost,
+                  onPressed: () {},
+                ),
+                QzButton(
+                  label: 'Perigo',
+                  type: QzButtonType.danger,
+                  onPressed: () {},
+                ),
+                QzButton(
+                  label: 'Médio',
+                  size: QzButtonSize.medium,
+                  onPressed: () {},
+                ),
+                QzButton(
+                  label: 'Continuar',
+                  icon: Icons.arrow_forward,
+                  onPressed: () {},
+                ),
+                QzButton(
+                  label: 'Entrar',
+                  expanded: true,
+                  onPressed: () {},
+                ),
               ],
             ),
           ],
